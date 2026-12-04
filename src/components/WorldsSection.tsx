@@ -6,7 +6,7 @@ import { worlds as worldsData } from '@/data/worlds';
 // Map worlds to their positions: top, bottom-left, bottom-right
 const getWorldByPosition = (position: 'top' | 'bottom-left' | 'bottom-right') => {
   const mapping: Record<string, 'top' | 'bottom-left' | 'bottom-right'> = {
-    'the-age-of-rika': 'top',
+    'the-rule-of-rika': 'top',
     'haven-world': 'bottom-left',
     'atomic-horizon': 'bottom-right',
   };
@@ -68,10 +68,10 @@ interface PieSectionProps {
 const PieSection = ({ world, position, onHoverStart, onHoverEnd, hoveredWorld, onTouchActivate }: PieSectionProps) => {
   const clipPath = pieSlices[position];
   const isHavenHovered = hoveredWorld === 'haven-world';
-  const isRikaHovered = hoveredWorld === 'the-age-of-rika';
+  const isRikaHovered = hoveredWorld === 'the-rule-of-rika';
   const isAtomicHovered = hoveredWorld === 'atomic-horizon';
   const isThisHaven = world.id === 'haven-world';
-  const isThisRika = world.id === 'the-age-of-rika';
+  const isThisRika = world.id === 'the-rule-of-rika';
   const isThisAtomic = world.id === 'atomic-horizon';
 
   // Text positioning for each slice - centered in the slice area
@@ -190,7 +190,7 @@ export const WorldsSection = () => {
   // Background image based on hovered world
   const backgroundImage =
     hoveredWorld === 'haven-world' ? '/content/images/world-haven-noir.jpg' :
-      hoveredWorld === 'the-age-of-rika' ? '/content/images/world-rika-liguni.png' :
+      hoveredWorld === 'the-rule-of-rika' ? '/content/images/world-rika-liguni.png' :
         hoveredWorld === 'atomic-horizon' ? '/content/images/world-atomic-horizon.png' :
           '/content/images/bg-planet.jpg';
 

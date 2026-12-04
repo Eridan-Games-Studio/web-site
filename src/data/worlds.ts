@@ -18,7 +18,7 @@ export interface World {
 
 export const worlds: World[] = [
   {
-    id: "the-age-of-rika",
+    id: "the-rule-of-rika",
     name: "Rule of Rika",
     slug: "the-rule-of-rika",
     description: "A mythic-ethnographic space opera setting rich in political intrigue, military conflict and soft sci-fi wonder.\n\nHere, alien civilizations with radically different biologies, cultures, and economies leverage their strengths in a cosmic contest orchestrated by the sentient planetoid Rika.\n\nNarrative Director: Tomislav Furlanis",

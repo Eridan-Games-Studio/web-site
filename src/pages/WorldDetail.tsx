@@ -10,7 +10,7 @@ import { getGamesByWorld } from '@/data/games';
 
 // World theme colors for consistency
 const worldColors: Record<string, { accent: string; bg: string; border: string }> = {
-  'the-age-of-rika': {
+  'the-rule-of-rika': {
     accent: 'text-cyan-400',
     bg: 'bg-cyan-500/10',
     border: 'border-cyan-500/30',
@@ -30,7 +30,7 @@ const worldColors: Record<string, { accent: string; bg: string; border: string }
 // Swipeable Pillar component for mobile
 const MobilePillarSwiper = ({ pillars, worldId }: { pillars: World['gameplayPillars']; worldId: string }) => {
   const [currentIndex, setCurrentIndex] = useState(0);
-  const colors = worldColors[worldId] || worldColors['the-age-of-rika'];
+  const colors = worldColors[worldId] || worldColors['the-rule-of-rika'];
 
   const nextPillar = () => {
     setCurrentIndex((prev) => (prev + 1) % pillars.length);
@@ -93,7 +93,7 @@ const MobilePillarSwiper = ({ pillars, worldId }: { pillars: World['gameplayPill
 
 // World gallery images - only Rule of Rika has images for now
 const worldGalleryImages: Record<string, { src: string; title: string; description: string }[]> = {
-  'the-age-of-rika': [
+  'the-rule-of-rika': [
     { src: '/content/images/world-rika-akvira.png', title: 'Akvira Empire', description: 'Prescient Alchemists' },
     { src: '/content/images/world-rika-liguni.png', title: 'Liguni Confluence', description: 'Pantemporal Symbionts' },
     { src: '/content/images/world-rika-zohar.png', title: "Zo-Har Unity", description: 'Gestalt Organism' },

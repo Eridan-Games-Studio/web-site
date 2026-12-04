@@ -9,7 +9,7 @@ import { worlds as worldsData, World } from '@/data/worlds';
 // Map worlds to their positions: top, bottom-left, bottom-right
 const getWorldByPosition = (position: 'top' | 'bottom-left' | 'bottom-right') => {
   const mapping: Record<string, 'top' | 'bottom-left' | 'bottom-right'> = {
-    'the-age-of-rika': 'top',
+    'the-rule-of-rika': 'top',
     'haven-world': 'bottom-left',
     'atomic-horizon': 'bottom-right',
   };
@@ -25,7 +25,7 @@ const pieSlices = {
 
 // World theme colors
 const worldColors: Record<string, { accent: string; bg: string; text: string; border: string }> = {
-  'the-age-of-rika': {
+  'the-rule-of-rika': {
     accent: 'text-cyan-400',
     bg: 'bg-cyan-500/10',
     text: 'text-cyan-200/80',
@@ -298,7 +298,7 @@ const Worlds = () => {
   // Background image based on hovered world
   const backgroundImage =
     hoveredWorld === 'haven-world' ? '/content/images/world-haven-noir.jpg' :
-      hoveredWorld === 'the-age-of-rika' ? '/content/images/world-rika-liguni.png' :
+      hoveredWorld === 'the-rule-of-rika' ? '/content/images/world-rika-liguni.png' :
         hoveredWorld === 'atomic-horizon' ? '/content/images/world-atomic-horizon.png' :
           '/content/images/bg-planet.jpg';
 

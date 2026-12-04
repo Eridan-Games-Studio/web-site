@@ -54,7 +54,7 @@ export const games: Game[] = [
     theme: ["Tactical"],
     mechanics: ["Dice", "Cards", "Draft", "Unit placement"],
     features: ["Unique races", "Assymetric strategies", "Designed for Pro play"],
-    world: "the-age-of-rika",
+    world: "the-rule-of-rika",
     wikiUrl: "https://eridan-games-studio.github.io/eridan-wiki/#/games/rika-board-game",
     distributionOrder: 2,
     developers: {
@@ -110,7 +110,7 @@ export const games: Game[] = [
     theme: ["Therapeutic", "Space Opera", "Narrative"],
     mechanics: ["Dice rolling", "Guided Imagination", "Narrative control"],
     features: ["Physical Components", "Print-and-Play"],
-    world: "the-age-of-rika",
+    world: "the-rule-of-rika",
     wikiUrl: "https://eridan-games-studio.github.io/eridan-wiki/#/games/rika-rpg",
     distributionOrder: 3,
     developers: {
@@ -161,7 +161,7 @@ export const games: Game[] = [
     theme: ["Puzzle"],
     mechanics: ["Resource management", "Puzzle", "Individual goals", "Engine building", "Semi-cooperative"],
     features: ["Crisis Solving", "Cooperation", "Physical Components"],
-    world: "the-age-of-rika",
+    world: "the-rule-of-rika",
     wikiUrl: "https://eridan-games-studio.github.io/eridan-wiki/#/games/engines-of-discord",
     distributionOrder: 4,
     developers: {
@@ -174,7 +174,7 @@ export const games: Game[] = [
     title: "Zoharia",
     slug: "zoharia",
     conceptArt: "/content/images/world-rika-zohar.png",
-    description: "You are Zo-Har, and this planet is yours to terraform. Race against planetary catastrophes and slumbering alien colossi to fulfill your grand mission and build the Mothertree.\n\nA cooperative terraforming strategy game where the planet itself is the puzzle.",
+    description: "You are Zo-Har, and this planet is yours to terraform. Race against planetary catastrophes and alien colossi to fulfill your grand mission and build the Mothertree.\n\nA cooperative terraforming strategy game where the planet itself is the puzzle.",
     shortDescription: "Shape a hostile alien world tile by tile before catastrophes and alien colossi undo your work.",
     image: "/content/images/world-rika-zohar.png",
     gallery: [],
@@ -201,7 +201,7 @@ export const games: Game[] = [
       "Open-Information Cooperation",
       "Variable Planetary Map & Hatchery Objectives"
     ],
-    world: "the-age-of-rika",
+    world: "the-rule-of-rika",
     wikiUrl: "",
     distributionOrder: 6,
     developers: {
