@@ -174,7 +174,7 @@ export const games: Game[] = [
     title: "Zoharia",
     slug: "zoharia",
     conceptArt: "/content/images/rika-zohar-zohar1.png",
-    description: "A barren, restless world refuses to sit still. Reshape the shifting hex map, grow biological Morphs, and anchor your Hatcheries before storms, giant Critters, or the ticking Clock reclaim your work.\n\nA cooperative terraforming strategy game where the planet itself is the puzzle.",
+    description: "You are Zo-Har, one of the five major races, and this planet is yours to terraform. Race against planetary catastrophes and slumbering alien colossi to fulfill your grand mission and build the Mothertree.\n\nA cooperative terraforming strategy game where the planet itself is the puzzle.",
     shortDescription: "A cooperative planetary terraforming puzzle where the hex map itself is what you rearrange.",
     image: "/content/images/rika-zohar-zohar1.png",
     gallery: [],
@@ -185,8 +185,22 @@ export const games: Game[] = [
     type: ["Board Game", "Strategy"],
     players: ["Co-operative"],
     theme: ["Space Opera", "Puzzle", "Exploration"],
-    mechanics: ["Tile Placement & Manipulation", "Shared Time Track", "Modular Abilities (Morphs)", "Pattern Building", "Dice-Driven Weather"],
-    features: ["1–4 Players (Solo Included)", "Non-Violent Terraforming", "Dynamic Living Hex Map", "Giant Planetary Fauna (Critters)", "Open-Information Cooperation"],
+    mechanics: [
+      "Map Addition & Deformation",
+      "Tile-Laying & Network Building",
+      "Multi-Use Cards (Morphs)",
+      "Action Retrieval & Combo Abilities",
+      "Shared Event Clock",
+      "Custom Weather & Critter Dice"
+    ],
+    features: [
+      "1–4 Players (Solo Mode Included)",
+      "Non-Violent Planetary Terraforming",
+      "Dynamic Rotating & Shifting Hex Map",
+      "Terrain-Unlocked Biological Upgrades",
+      "Unpredictable Alien Colossi (Critters)",
+      "Shared Mothership Powers & Open Cooperation"
+    ],
     world: "the-age-of-rika",
     wikiUrl: "",
     distributionOrder: 6,
