@@ -35,15 +35,15 @@ export const games: Game[] = [
     id: "rika-board-game",
     title: "The Rite of Rika",
     slug: "rika-board-game",
-    conceptArt: "/content/images/rika-akvira-maro-1.png",  // Add this line
+    conceptArt: "/content/images/world-rika-akvira-alt.png",  // Add this line
     description: "A tactical 2vs2 board game experience. Jointly command one of the four unique races in an asymmetric strategic battle fought on two fronts using powerful cards, units and limited communication.",
     shortDescription: "2vs2 fully asymmetrical card driven skirmish game with unique rules and mechanics.",
-    image: "/content/images/rika-liguni-zeleni.png",
+    image: "/content/images/world-rika-liguni.png",
 
     gallery: [
-      "/content/images/rikabgg1.jpg",
-      "/content/images/rikabgg2.jpg",
-      "/content/images/rikabgg3.jpg"
+      "/content/images/game-rite-of-rika-gallery-1.jpg",
+      "/content/images/game-rite-of-rika-gallery-2.jpg",
+      "/content/images/game-rite-of-rika-gallery-3.jpg"
     ],
     status: "Design Phase",
     releaseDate: "Upcoming",
@@ -70,11 +70,11 @@ export const games: Game[] = [
     slug: "haven-rpg",
     description: "In this game, you step into Haven City—a place where crime, corruption, and the paranormal overlap. The city itself seems alive, bending events toward chaos while factions, cults, and desperate people fight for control.\n\nAs a player, you'll investigate mysteries, confront the supernatural, and navigate shifting alliances. Every choice carries weight: your reputation, resources, and dark secrets shape not only your fate but how the city responds to you.\n\nExpect tense missions, flavorful downtime, and a constant struggle between survival, influence, and the unseen forces that lurk in every shadow.",
     shortDescription: "A supernatural-noir RPG steeped in crime, occult mystery, and urban paranoia.",
-    image: "/content/images/haven.png",
+    image: "/content/images/game-haven-rpg.png",
     gallery: [
-      "/content/images/haventest1.jpg",
-      "/content/images/haventest2.jpg",
-      "/content/images/haventest3.jpg"
+      "/content/images/game-haven-rpg-gallery-1.jpg",
+      "/content/images/game-haven-rpg-gallery-2.jpg",
+      "/content/images/game-haven-rpg-gallery-3.jpg"
     ],
     status: "Testing Phase",
     releaseDate: "Upcoming",
@@ -96,10 +96,10 @@ export const games: Game[] = [
     id: "rika-rpg",
     title: "RIKA: RPG",
     slug: "rika-rpg",
-    conceptArt: "/content/images/rika-dindra-zemlja.png",  // Add this line
+    conceptArt: "/content/images/world-rika-dindrae.png",  // Add this line
     description: "A deeply relational space-opera RPG inspired by psychotherapeutic principles.\n\nBy inhabiting radically different alien minds, you'll explore the world—and discover your own character—through their distinct ways of sensing, thinking, and relating.",
     shortDescription: "Therapeutically inspired deeply relational narrative RPG",
-    image: "/content/images/rika-dindra-zemlja.png",
+    image: "/content/images/world-rika-dindrae.png",
     gallery: [],
     status: "Design Phase",
     releaseDate: "Upcoming",
@@ -147,10 +147,10 @@ export const games: Game[] = [
     id: "engines-of-discord",
     title: "Rika: Engines of Discord",
     slug: "engines-of-discord",
-    conceptArt: "/content/images/rika-liguni-zeleni.png",  // Add this line
+    conceptArt: "/content/images/world-rika-liguni.png",  // Add this line
     description: "Your spaceship's systems are spiraling into chaos. Balance the ship's resources and player progression before time, resources, or friendships run out.\n\nA semi-cooperative strategy game where every solved crisis flips into a fresh dilemma.",
     shortDescription: "Multiplayer semi-cooperative event solving and engine building game.",
-    image: "/content/images/discord.jpg",
+    image: "/content/images/game-engines-of-discord.jpg",
     gallery: [],
     status: "Development Phase",
     releaseDate: "Upcoming",
@@ -173,10 +173,10 @@ export const games: Game[] = [
     id: "zoharia",
     title: "Zoharia",
     slug: "zoharia",
-    conceptArt: "/content/images/rika-zohar-zohar1.png",
+    conceptArt: "/content/images/world-rika-zohar.png",
     description: "You are Zo-Har, and this planet is yours to terraform. Race against planetary catastrophes and slumbering alien colossi to fulfill your grand mission and build the Mothertree.\n\nA cooperative terraforming strategy game where the planet itself is the puzzle.",
     shortDescription: "Shape a hostile alien world tile by tile before catastrophes and alien colossi undo your work.",
-    image: "/content/images/rika-zohar-zohar1.png",
+    image: "/content/images/world-rika-zohar.png",
     gallery: [],
     status: "Development Phase",
     releaseDate: "Upcoming",

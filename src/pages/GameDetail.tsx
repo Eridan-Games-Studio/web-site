@@ -8,15 +8,15 @@ import { getGameById, getGamesByWorld } from '@/data/games';
 import { getWorldByGameId } from '@/data/worlds';
 
 const developerImages: Record<string, string> = {
-  'Borjan Dujmović': '/content/images/boki2.jpg',
-  'Dino Đorić': '/content/images/dino2.jpg',
-  'Matej Pupačić': '/content/images/Maki.jpg',
-  'Matija': '/content/images/matijatest.jpg',
-  'Nikola Serdarević': '/content/images/nikola.jpg',
-  'Sven Vukelić': '/content/images/sven.jpg',
-  'Vuk Dragičević': '/content/images/vuk.jpg',
-  'Tomislav Furlanis': '/content/images/slika.tom.jpg',
-  'Siniša Družeta': '/content/images/sinisa.jpg',
+  'Borjan Dujmović': '/content/images/team-borjan-dujmovic.jpg',
+  'Dino Đorić': '/content/images/team-dino-doric.jpg',
+  'Matej Pupačić': '/content/images/team-matej-pupacic.jpg',
+  'Matija': '/content/images/team-matija-dukic.jpg',
+  'Nikola Serdarević': '/content/images/team-nikola-serdarevic.jpg',
+  'Sven Vukelić': '/content/images/team-sven-vukelic.jpg',
+  'Vuk Dragičević': '/content/images/team-vuk-dragicevic.jpg',
+  'Tomislav Furlanis': '/content/images/team-tomislav-furlanis.jpg',
+  'Siniša Družeta': '/content/images/team-sinisa-druzeta.jpg',
 };
 
 const GameDetail = () => {

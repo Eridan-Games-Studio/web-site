@@ -22,7 +22,7 @@ export const worlds: World[] = [
     name: "Rule of Rika",
     slug: "the-rule-of-rika",
     description: "A mythic-ethnographic space opera setting rich in political intrigue, military conflict and soft sci-fi wonder.\n\nHere, alien civilizations with radically different biologies, cultures, and economies leverage their strengths in a cosmic contest orchestrated by the sentient planetoid Rika.\n\nNarrative Director: Tomislav Furlanis",
-    image: "/content/images/world-rika2.png",
+    image: "/content/images/world-rika.png",
     games: ["rika-board-game", "rika-rpg", "engines-of-discord", "zoharia"],
     tagline: "A mythic space opera with radically alien species at the forefront. Political intrigue, galaxy-spanning conflicts, and high-stakes adventures!",
     wikiUrl: "https://eridan-games-studio.github.io/eridan-wiki/#/worlds/rule-of-rika/rule-of-rika",

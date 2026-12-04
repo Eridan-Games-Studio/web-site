@@ -11,7 +11,7 @@ export const Footer = () => {
           {/* Logo */}
           <Link to="/" className="flex items-center gap-3">
             <div className="w-8 h-8 rounded-lg overflow-hidden border border-primary/30 flex items-center justify-center">
-              <img src="/content/images/eridan-logo-vuk.png" alt="Eridan Games" width={32} height={32} className="w-full h-full object-cover" />
+              <img src="/content/images/brand-eridan-logo.png" alt="Eridan Games" width={32} height={32} className="w-full h-full object-cover" />
             </div>
             <span className="font-fantasy text-lg">Eridan Games</span>
           </Link>

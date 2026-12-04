@@ -132,7 +132,7 @@ const About = () => {
               </div>
               <div className="relative aspect-video rounded-xl overflow-hidden border-glow">
                 <img
-                  src="/content/images/galaxy.jpg"
+                  src="/content/images/bg-galaxy.jpg"
                   alt="Galaxy background"
                   className="w-full h-full object-cover"
                 />

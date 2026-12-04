@@ -297,10 +297,10 @@ const Worlds = () => {
 
   // Background image based on hovered world
   const backgroundImage =
-    hoveredWorld === 'haven-world' ? '/content/images/world.noir.jpg' :
-      hoveredWorld === 'the-age-of-rika' ? '/content/images/rika-liguni-zeleni.png' :
+    hoveredWorld === 'haven-world' ? '/content/images/world-haven-noir.jpg' :
+      hoveredWorld === 'the-age-of-rika' ? '/content/images/world-rika-liguni.png' :
         hoveredWorld === 'atomic-horizon' ? '/content/images/world-atomic-horizon.png' :
-          '/content/images/planet.jpg';
+          '/content/images/bg-planet.jpg';
 
   return (
     <div className="min-h-screen bg-cosmic-gradient">

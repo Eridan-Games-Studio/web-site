@@ -94,10 +94,10 @@ const MobilePillarSwiper = ({ pillars, worldId }: { pillars: World['gameplayPill
 // World gallery images - only Rule of Rika has images for now
 const worldGalleryImages: Record<string, { src: string; title: string; description: string }[]> = {
   'the-age-of-rika': [
-    { src: '/content/images/rika-akvira-maro.png', title: 'Akvira Empire', description: 'Prescient Alchemists' },
-    { src: '/content/images/rika-liguni-zeleni.png', title: 'Liguni Confluence', description: 'Pantemporal Symbionts' },
-    { src: '/content/images/rika-zohar-zohar1.png', title: "Zo-Har Unity", description: 'Gestalt Organism' },
-    { src: '/content/images/rika-dindra-zemlja.png', title: 'Dindrae Tetrarky', description: 'Aura Emitters' },
+    { src: '/content/images/world-rika-akvira.png', title: 'Akvira Empire', description: 'Prescient Alchemists' },
+    { src: '/content/images/world-rika-liguni.png', title: 'Liguni Confluence', description: 'Pantemporal Symbionts' },
+    { src: '/content/images/world-rika-zohar.png', title: "Zo-Har Unity", description: 'Gestalt Organism' },
+    { src: '/content/images/world-rika-dindrae.png', title: 'Dindrae Tetrarky', description: 'Aura Emitters' },
   ],
   'haven-world': [],
   'atomic-horizon': [],

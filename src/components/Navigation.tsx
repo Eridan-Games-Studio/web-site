@@ -41,7 +41,7 @@ export const Navigation = () => {
             {/* Logo */}
             <Link to="/" className="flex items-center gap-3 group">
               <div className="w-10 h-10 rounded-lg overflow-hidden border border-primary/30 flex items-center justify-center group-hover:glow-purple transition-all duration-300">
-                <img src="/content/images/eridan-logo-vuk.png" alt="Eridan Games" width={40} height={40} className="w-full h-full object-cover" />
+                <img src="/content/images/brand-eridan-logo.png" alt="Eridan Games" width={40} height={40} className="w-full h-full object-cover" />
               </div>
               <span className="font-fantasy text-xl tracking-wide hidden sm:block">
                 Eridan Games
