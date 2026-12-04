@@ -110,11 +110,7 @@
     "description": "Your spaceship's systems are spiraling into chaos. Balance the ship's resources and player progression before time, resources, or friendships run out.\n\nA semi-cooperative strategy game where every solved crisis flips into a fresh dilemma.",
     "shortDescription": "Multiplayer semi-cooperative event solving and engine building game.",
     "image": "discord.jpg",
-     "gallery": [
-      "EOD.20.01.png",
-      "EOD.20.01.two.png",
-      "EOD.20.01.three.png"
-    ],
+    "gallery": [],
     "status": "Development Phase",
     "releaseDate": "Upcoming",
     "platforms": ["Tabletop", "Gamefound"],

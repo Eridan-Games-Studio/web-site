@@ -119,7 +119,7 @@ const GameDetail = () => {
                   <span className="text-primary">◆</span>
                   About the Game
                 </h2>
-                <p className="text-muted-foreground leading-relaxed text-base sm:text-lg">
+                <p className="text-muted-foreground leading-relaxed text-base sm:text-lg whitespace-pre-line">
                   {game.description}
                 </p>
               </motion.section>
@@ -248,7 +248,7 @@ const GameDetail = () => {
                           <h4 className="text-sm font-medium text-foreground mb-3">
                             More from {world.name}
                           </h4>
-                          <div className="flex gap-3">
+                          <div className="flex flex-wrap gap-3">
                             {relatedGames.map((related) => (
                               <Link
                                 key={related.id}

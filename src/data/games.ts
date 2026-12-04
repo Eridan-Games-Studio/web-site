@@ -151,11 +151,7 @@ export const games: Game[] = [
     description: "Your spaceship's systems are spiraling into chaos. Balance the ship's resources and player progression before time, resources, or friendships run out.\n\nA semi-cooperative strategy game where every solved crisis flips into a fresh dilemma.",
     shortDescription: "Multiplayer semi-cooperative event solving and engine building game.",
     image: "/content/images/discord.jpg",
-    gallery: [
-      "/content/images/EOD.20.01.png",
-      "/content/images/EOD.20.01.two.png",
-      "/content/images/EOD.20.01.three.png"
-    ],
+    gallery: [],
     status: "Development Phase",
     releaseDate: "Upcoming",
     platforms: ["Tabletop", "Gamefound"],
@@ -171,6 +167,32 @@ export const games: Game[] = [
     developers: {
       gameDirector: "Siniša Družeta",
       leadDesigner: "Tomislav Furlanis"
+    }
+  },
+  {
+    id: "zoharia",
+    title: "Zoharia",
+    slug: "zoharia",
+    conceptArt: "/content/images/rika-zohar-zohar1.png",
+    description: "A barren, restless world refuses to sit still. Reshape the shifting hex map, grow biological Morphs, and anchor your Hatcheries before storms, giant Critters, or the ticking Clock reclaim your work.\n\nA cooperative terraforming strategy game where the planet itself is the puzzle.",
+    shortDescription: "A cooperative planetary terraforming puzzle where the hex map itself is what you rearrange.",
+    image: "/content/images/rika-zohar-zohar1.png",
+    gallery: [],
+    status: "Development Phase",
+    releaseDate: "Upcoming",
+    platforms: ["Tabletop", "Tabletop Simulator", "Gamefound"],
+    synopsis: "One organism, many swarms, and 72 ticks of the Clock—can you terraform a restless planet before time runs out?",
+    type: ["Board Game", "Strategy"],
+    players: ["Co-operative"],
+    theme: ["Space Opera", "Puzzle", "Exploration"],
+    mechanics: ["Tile Placement & Manipulation", "Shared Time Track", "Modular Abilities (Morphs)", "Pattern Building", "Dice-Driven Weather"],
+    features: ["1–4 Players (Solo Included)", "Non-Violent Terraforming", "Dynamic Living Hex Map", "Giant Planetary Fauna (Critters)", "Open-Information Cooperation"],
+    world: "the-age-of-rika",
+    wikiUrl: "",
+    distributionOrder: 6,
+    developers: {
+      gameDirector: "Tomislav Furlanis",
+      leadDesigner: "Nikica Ninko Guscic"
     }
   }
 ];
