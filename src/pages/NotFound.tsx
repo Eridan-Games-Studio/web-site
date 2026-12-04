@@ -14,8 +14,9 @@ function useScrambleText(text: string, delayMs = 600, intervalMs = 40) {
 
   useEffect(() => {
     let resolved = 0;
+    let intervalId: ReturnType<typeof setInterval> | undefined;
     const timeout = setTimeout(() => {
-      const id = setInterval(() => {
+      intervalId = setInterval(() => {
         resolved++;
         setDisplay(
           text.slice(0, resolved) +
@@ -23,11 +24,13 @@ function useScrambleText(text: string, delayMs = 600, intervalMs = 40) {
               GLYPHS[Math.floor(Math.random() * GLYPHS.length)]
             ).join("")
         );
-        if (resolved >= text.length) clearInterval(id);
+        if (resolved >= text.length && intervalId) clearInterval(intervalId);
       }, intervalMs);
-      return () => clearInterval(id);
     }, delayMs);
-    return () => clearTimeout(timeout);
+    return () => {
+      clearTimeout(timeout);
+      if (intervalId) clearInterval(intervalId);
+    };
   }, [text, delayMs, intervalMs]);
 
   return display;
@@ -92,7 +95,7 @@ const NotFound = () => {
 
             <Link
               to="/worlds"
-              className="inline-flex items-center gap-2 rounded-lg border border-secondary/20 px-8 py-3 font-medium text-secondary/80 transition-all hover:border-secondary/50 hover:text-secondary hover:bg-secondary/5"
+              className="group inline-flex items-center gap-2 rounded-lg border border-secondary/20 px-8 py-3 font-medium text-secondary/80 transition-all hover:border-secondary/50 hover:text-secondary hover:bg-secondary/5"
             >
               <span>Explore Worlds</span>
               <span className="transition-transform group-hover:translate-x-0.5">&#8594;</span>

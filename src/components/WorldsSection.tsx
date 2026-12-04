@@ -101,7 +101,7 @@ const PieSection = ({ world, position, onHoverStart, onHoverEnd, hoveredWorld, o
 
   return (
     <Link
-      to="/worlds"
+      to={`/worlds/${world.slug}`}
       className="absolute inset-0 group focus-visible:outline-none touch-manipulation"
       style={{ clipPath }}
       aria-label={`Explore ${world.name} world`}

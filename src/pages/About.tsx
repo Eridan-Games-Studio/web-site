@@ -198,7 +198,7 @@ const About = () => {
                   className="group flex flex-col items-center transition-transform hover:scale-105"
                 >
                   {/* Avatar Circle */}
-                  <div className="mb-3 h-[120px] w-[120px] overflow-hidden rounded-full border-3 border-primary/50 transition-colors group-hover:border-secondary">
+                  <div className="mb-3 h-[120px] w-[120px] overflow-hidden rounded-full border-[3px] border-primary/50 transition-colors group-hover:border-secondary">
                     <img
                       src={member.avatar}
                       alt={member.name}

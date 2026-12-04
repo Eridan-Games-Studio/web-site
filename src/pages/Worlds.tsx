@@ -117,8 +117,10 @@ const PieSection = ({ world, position, isActive, onHoverStart, onHoverEnd, onTou
   );
 };
 
+type WorldColorTheme = (typeof worldColors)[string];
+
 // Swipable Pillar component for mobile
-const MobilePillarSwiper = ({ pillars, colors }: { pillars: World['gameplayPillars']; colors: any }) => {
+const MobilePillarSwiper = ({ pillars, colors }: { pillars: World['gameplayPillars']; colors: WorldColorTheme }) => {
   const [currentIndex, setCurrentIndex] = useState(0);
 
   const nextPillar = () => {
@@ -128,6 +130,9 @@ const MobilePillarSwiper = ({ pillars, colors }: { pillars: World['gameplayPilla
   const prevPillar = () => {
     setCurrentIndex((prev) => (prev - 1 + pillars.length) % pillars.length);
   };
+
+  const activePillar = pillars[currentIndex] ?? pillars[0];
+  if (!activePillar) return null;
 
   return (
     <div className="lg:hidden space-y-6">
@@ -157,10 +162,10 @@ const MobilePillarSwiper = ({ pillars, colors }: { pillars: World['gameplayPilla
             }}
           >
             <h4 className={`font-fantasy text-2xl font-bold ${colors.accent} mb-6 uppercase tracking-wider`}>
-              {pillars[currentIndex].title}
+              {activePillar.title}
             </h4>
             <div className="space-y-4">
-              {pillars[currentIndex].text.split('\n\n').map((para, i) => (
+              {activePillar.text.split('\n\n').map((para, i) => (
                 <p key={i} className="text-muted-foreground text-sm leading-relaxed">
                   {para}
                 </p>

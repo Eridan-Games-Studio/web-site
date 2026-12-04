@@ -2,7 +2,6 @@ import { Starfield } from '@/components/Starfield';
 import { Navigation } from '@/components/Navigation';
 import { HeroSection } from '@/components/HeroSection';
 import { WorldsSection } from '@/components/WorldsSection';
-import { GamesSection } from '@/components/GamesSection';
 import { CommunitySection } from '@/components/CommunitySection';
 import { Footer } from '@/components/Footer';
 

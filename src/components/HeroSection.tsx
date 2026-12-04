@@ -16,13 +16,6 @@ const statusColors: Record<string, string> = {
 export const HeroSection = () => {
   const prefersReducedMotion = useReducedMotion();
 
-  const scrollToContent = () => {
-    const worldsSection = document.getElementById('worlds');
-    if (worldsSection) {
-      worldsSection.scrollIntoView({ behavior: 'smooth' });
-    }
-  };
-
   return (
     <section className="relative min-h-[85vh] flex items-center justify-center overflow-hidden pt-16 pb-8">
       {/* Base cosmic gradient */}

@@ -56,7 +56,7 @@ export const CharacterSheet = ({ member, isOpen, onClose }: CharacterSheetProps)
                 <div className="relative">
                   {/* Header */}
                   <div className="mb-6 flex items-start gap-6">
-                    <div className="h-24 w-24 flex-shrink-0 overflow-hidden rounded-full border-3 border-primary/50 sm:h-32 sm:w-32">
+                    <div className="h-24 w-24 flex-shrink-0 overflow-hidden rounded-full border-[3px] border-primary/50 sm:h-32 sm:w-32">
                       <img
                         src={member.avatar}
                         alt={member.name}

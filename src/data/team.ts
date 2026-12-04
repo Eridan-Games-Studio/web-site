@@ -88,7 +88,7 @@ export const teamMembers: TeamMember[] = [
       "On-the-Fly Design"
     ],
     currentQuest: [
-      "Lead design for the Rule of Rika BGG",
+      "Lead design for The Rite of Rika",
       "Systematically analyzing all strategic and card interactions I can get my hands on",
       "Deconstructing core loops and mechanics"
     ]
@@ -155,7 +155,8 @@ export const teamMembers: TeamMember[] = [
     class: "The Art Knight",
     vibe: "Epic Nostalgist",
     avatar: "/content/images/team-vuk-dragicevic.jpg",
-    backstory: "I am an artist, swordsman, and devoted lover of the '80s, as well as of epic and science fiction. I discovered my passion for drawing at an early age and began designing simple board games during elementary school. Years later, I graduated from the Academy of Fine Arts in Belgrade while pursuing my other passion — two-handed sword fighting — competing in Bohurt and HEMA tournaments. In my previous work at Dazbog Games and Order Chaos Games, I've contributed as an artist, designer, and concept artist. Overall, I love channeling my love of science fiction into creating entirely original races, heroes, and monsters visuals. Here, at Eridan Games, I occupy the Art Director position for the Rule of Rika Board Game. In alignment with narrative direction, I have developed the canonical visual concepts for the first seven Rule of Rika races.",    strengths: [
+    backstory: "I am an artist, swordsman, and devoted lover of the '80s, as well as of epic and science fiction. I discovered my passion for drawing at an early age and began designing simple board games during elementary school. Years later, I graduated from the Academy of Fine Arts in Belgrade while pursuing my other passion — two-handed sword fighting — competing in Bohurt and HEMA tournaments. In my previous work at Dazbog Games and Order Chaos Games, I've contributed as an artist, designer, and concept artist. Overall, I love channeling my love of science fiction into creating entirely original races, heroes, and monsters visuals. Here, at Eridan Games, I occupy the Art Director position for the Rule of Rika Board Game. In alignment with narrative direction, I have developed the canonical visual concepts for the first seven Rule of Rika races.",
+    strengths: [
       "Meticulous concept development",
       "Maximum effort and excellent teamwork (with excellent people!)"
     ],
@@ -246,7 +247,7 @@ export const teamMembers: TeamMember[] = [
       "Market Specialist"
     ],
     currentQuest: [
-      "Game Director for Rika: Red Alert",
+      "Game Director for Rika: Engines of Discord",
       "Investigating new system relations",
       "Scrutinizing promising games on the market"
     ]

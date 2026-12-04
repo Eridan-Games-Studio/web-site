@@ -6,18 +6,7 @@ import { Navigation } from '@/components/Navigation';
 import { Footer } from '@/components/Footer';
 import { getGameById, getGamesByWorld } from '@/data/games';
 import { getWorldByGameId } from '@/data/worlds';
-
-const developerImages: Record<string, string> = {
-  'Borjan Dujmović': '/content/images/team-borjan-dujmovic.jpg',
-  'Dino Đorić': '/content/images/team-dino-doric.jpg',
-  'Matej Pupačić': '/content/images/team-matej-pupacic.jpg',
-  'Matija': '/content/images/team-matija-dukic.jpg',
-  'Nikola Serdarević': '/content/images/team-nikola-serdarevic.jpg',
-  'Sven Vukelić': '/content/images/team-sven-vukelic.jpg',
-  'Vuk Dragičević': '/content/images/team-vuk-dragicevic.jpg',
-  'Tomislav Furlanis': '/content/images/team-tomislav-furlanis.jpg',
-  'Siniša Družeta': '/content/images/team-sinisa-druzeta.jpg',
-};
+import { teamMembers } from '@/data/team';
 
 const GameDetail = () => {
   const { gameId } = useParams<{ gameId: string }>();
@@ -179,7 +168,7 @@ const GameDetail = () => {
                   </h2>
                   <div className="flex flex-wrap gap-4">
                     {developers.map((dev, index) => {
-                      const devImage = developerImages[dev.name];
+                      const devImage = teamMembers.find((m) => m.name === dev.name)?.avatar;
                       return (
                         <div
                           key={index}
